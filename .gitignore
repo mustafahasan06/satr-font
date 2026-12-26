@@ -1,0 +1,5 @@
+# Built files are attached to each release instead.
+dist/
+# Store fonts saved by install_poco.py
+backup/
+__pycache__/

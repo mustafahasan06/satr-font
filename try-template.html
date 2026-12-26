@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sater · ساتر</title>
+<style>
+@font-face { font-family: Sater; src: url(data:font/ttf;base64,FONT_DATA) format("truetype"); font-weight: 100 900 }
+:root { color-scheme: light dark; --bg:#f8f8f6; --card:#fff; --ink:#1b2846; --soft:#53607a; --edge:#dce0e9 }
+@media (prefers-color-scheme:dark){:root{--bg:#101626;--card:#1a2237;--ink:#f4f6fc;--soft:#b9c4dd;--edge:#34405d}}
+body { margin: auto; padding: 24px; max-width: 38rem; background:var(--bg); color:var(--ink); font: 18px/1.55 system-ui,sans-serif }
+h1 {display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 24px}
+h1::before {content:"";width:42px;height:32px;display:block;order:1;border-top:3px solid #e9ae53;border-bottom:4px solid #e86872;background:repeating-linear-gradient(90deg,#192443,#4966a3 5px,#192443 10px)}
+h1 span{order:2}p{color:var(--soft);margin:4px 0}textarea,section{box-sizing:border-box;width:100%;border-radius:18px;background:var(--card);border:1px solid var(--edge);padding:16px;margin:14px 0;color:inherit}
+textarea{border-color:var(--soft);resize:vertical}textarea:focus{outline:3px solid #809ade}
+textarea,section div{font: 23px/1.72 Sater,sans-serif}
+</style>
+<h1>Sater <span lang="ar" dir="rtl">ساتر</span></h1>
+<label for="t" lang="ar" dir="rtl" style="display:block">جرّب الخط بالعربية أو الإنجليزية. لا تُحفظ الكتابة.</label>
+<label for="t">Try the font in Arabic or English. Your input isn’t saved.</label>
+<textarea id="t" rows="4" dir="auto" autocomplete="off" autocorrect="off" spellcheck="false"></textarea>
+<p lang="ar" dir="rtl">يغطي الخط الكلمات المطابقة بستارة ملوّنة أو بشريط بلون النص، حسب دعم جهازك.</p>
+<p>Matching words appear behind a curtain, or a solid bar on devices without colour font support.</p>
+<section>
+<div lang="ar" dir="rtl">شذى تكتب تعليقًا بالعربية</div>
+<div>Shatha is writing a comment in English.</div>
+</section>
+</html>

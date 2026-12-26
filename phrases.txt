@@ -1,0 +1,372 @@
+# For the Sater app only: what a font cannot do, because it sees one word at a time. One entry per line.
+#   ابن كلب     a phrase. Each word also matches with a prefix (و ف ب ك ل ال يا ...), so ابن الكلب is included
+#   ابن/بنت كلب/كلبة   short for every combination, here four phrases
+#   ابو~        this word also matches with a pronoun ending (ابوك, ابوكم, ابوها)
+#   ? حمار~     only in strict mode, because the word also has an ordinary meaning
+#   ? سافل/حقير*   a star at the end of a line of single words: all of them match with any ending
+#   ! بعير      never cover this word, although it looks like a prefix plus a listed word (ب + عير)
+# A phrase that starts with "يا" also matches when it is written as one word (ياكلب).
+# Letters, harakat, kashida and repeated letters are compared as in words-ar.txt.
+
+# Phrases
+# Son, daughter or child of an insult. "ابن كلاب", "بن مرة" and "بن حرام" are names of old Arab families, so they are left out.
+ابن/يبن/بنت/ولد/اولاد/ولاد/يولاد/عيال/ابناء/بنات/ود/بت/عيل/اخو/اخت/اخوات/نسل كلب/كلبة/ستين
+بن/بني الكلب/الكلبة/ستين
+ك س ام~/اخت~/مك/ختك
+بنت/ولد/اولاد/ولاد/عيال/ابناء/بنات/اخوان كلاب/لكلب/لكلاب/جلب/جلبة/جلاب
+ابن/بن/بت/ولد جلب/جلبة/الجلاب/لكلب/لكلاب
+ابن/بن/بنت/ولد/اولاد/ولاد/عيال/ابناء/بنات/ود/بت/اخو/اخت وسخة/وسخ/وصخة/وصخ/زبالة/خنزير/خنزيرة/خنازير/حمار/حمارة/حمير/جحش/تيس/بهيمة/بهايم/جزمة/جزم/صرمة/صرماية/قندرة/كندرة/قنادر/شليتة/شلشة/زانية/زواني/بغي/بغايا/ساقطة/ساقطات/فاجرة/سافلة/سفلة/عطاية/عطاي/لقيطة/داشرة/دواشر/زربة/زق/خرية
+ابن/بن/يبن/بنت/ولد/اولاد/ولاد/عيال/ابناء/ود/بت المرة/المرا/الواطي/الواطية/الواطيين/الحقير/الحقيرة/النذل/السافل/النجس/النجسة/الانجاس/النجسين/القذرة/نعل/نعال/اللبوة/المعفن/المعفنة/المعفنين/الاوساخ/الحرامية/القردة/الشيخات/الملعون/الملعونة/الموامس
+ابن/بنت/ولد/اولاد/ولاد/عيال/ابناء/بنات/ود/بت/يبن/يولاد/اولد/وليد حرام/لحرام/لحرم/احرام
+بن الحرام
+ابن/بنت/ولاد/عيال/بنات/ود/بت زنا/زنى/زنة
+ولد/اولاد/ابناء زنا/زنى/زنة
+ابن/بن/بنت/ولد/اولاد/ولاد/عيال/ابناء/بنات المتعة/متعة/المسيار/كاولي/كاولية/سرسرية/هتلية/شوارعية/مواخير/المواخير
+ابن/بن/بنت/ولد/اولاد/ولاد/عيال ديك/دين/دينك/ميتين كلب/ام~/المرة/الكلاب
+ابن/بن/بنت/ولد/اولاد/ولاد ميتين
+ود/بت/ولاد/اولاد العزبات/الفدادية/الغلفا/الغلفاء/غلفا/غلفة
+ود العزبة
+يا ابن/بن/بنت مرة/المرة
+احفاد/اخوان القردة/الخنازير
+? يا ابرص/ابكم/اجرب/احدب/احول/اخرس/اصلع/اطرش/اعرج/اعمى/اعور/اقرع/اقزام/قزم/قزمة/امعة/جبان/بقر/بقرة/بومة/بغي/برميل/بهلول/بيئة/ثور/تور/جاسوس/جوعان/جيعان/حرمة/حية/عقربة/خادم/خادمة/خدام/خدامة/خروف/نعجة/معزة/غنم/دب/دبة/فيل/فيلة/قرد/قردة/سعدان/سعدانة/ذبابة/ذيل/رخيص/رخيصة/رخيصات/سوقي/سوقية/اسود/سوداء/سودا/سودة/فحم/فحمة/كحل/كحلة/كوز/عبيد/عبدة/شحات/شحاد/شحاذ/شحاتين/طرطور/عاجز/عجوز/فاشل/فاشلة/قروي/كافر/كافرة/كفار/كفرة/لعين/لعينة/مجنون/مجنونة/مريض/مريضة/مسخوط/مسخوطة/مشلول/مشوه/متوحد/داون/منحرف/نكرة/نصاب/ورع/وغد/اوغاد/احمق/حمقى/غبي/غبية/اغبياء/اهبل/هبلة
+? ايها/ايتها وغد/اوغاد/احمق/حمقى/حمقاء/غبي/غبية/اغبياء/ابله/لعين/لعينة/ملعون/مجنون/جبان/قرد
+? ابن/بن/بنت/ولد/اولاد/ولاد/عيال/ابناء/بنات/بت/ود شوارع/الشوارع/شارع/الشارع/الشحاطة/الحذاء/البلاعة/بلاعة/الركعة/العريضة/عار/العار/الملاهي/ملاهي/الهرمة/ماما/المطلقة/الخادمة/خايسة/دايحة/الدايحات/العلق/اليهودي/يهودي/يهودية/المجوسية/الكافر/الكافرة/النوري/الهندية/هبلة/السوق/الزنقة/ليل/الليل/الهوى/شمال/الزنا/زنا/احبة/احبا/الرقاصة/رقاصة/الخدامة/خدامة/الخادم/العبيطة/الهبلة/المجنونة/الهجالة/الطحان/الزامل/عوين/اليهودية/النصرانية/السودا/السوداء/العبدة/العبيد/الخدام/الشحات/الشحاتة/الشغالة/البواب/الخايسة/الرخيصة/رخيصة/الدايحة/الخاينة/الفاسدة/البارات/السفاح/الخطيئة/النورية/القديمة/ابليس
+? ابن/ولاد الذين/اللذين/الايه
+# "O dog": calling somebody one of these is always an insult, the word alone often is not.
+يا كلب/كلبة/كلاب/كلبون/جلب/جلاب/حمار/حمارة/حمير/حيوان/حيوانة/حيوانات/جحش/جحشة/تيس/خنزير/خنزيرة/خنازير/بهيمة/بهايم/بهيم/مطي/مطية/حثالة/زبالة/قمامة/حشرة/حقير/حقيرة/حقراء/نذل/نذلة/انذال/سافل/سافلة/سفلة/واطي/واطية/واطيين/خسيس/خسيسة/وضيع/وغد/اوغاد/وسخ/وسخة/وسخين/وصخ/وصخة/اوصخ/اوسخ/قذر/قذرة/قذرين/نجس/نجسة/انجاس/معفن/معفنة/معفنين/ساقط/ساقطة/ساقطين/زاني/زانية/فاجر/فاجرة/لقيط/لقيطة/ملعون/ملعونة/ملاعين/جزمة/صرماية/صرمة/قندرة/كندرة/نعال/نعلة/شحاطة/خري/نعل/كيوة/شبشب/عديم/عديمة/قليل/قليلة/بايرة/سرسري/سرسرية/هتلي/هتلية/كاولي/كاولية/زق/زقة/زبل/حلوف/حلوفة/قواد/قوادة/عطاي/عطاية/رمة/عرة/زفت/بغل/بغلة/كر/جربوع/جربوعة/منحط/منحطة/تافه/تافهة/جرذ/جرذان/خايس/خايسة/معوق/معاق/منغولي/متخلف/متخلفة/متخلفين/زنجي/جربانين/اوساخ/عفن/شخة/دودة/صرصور/صراصير/غوريلا/شمبانزي/منيو/قاي/بيتش/كهبة/فحبة/عب/نقوشة/المنقش/عطايا/جايحة/خرخر/قمل/قملة/داشر/داشرة/شاذ/شواذ/زامل/نقش/طحان/فرخ/علق/لبوة/لباوي
+ايها/ايتها كلب/كلبة/كلاب/خنزير/خنزيرة/خنازير/حمار/حمير/حيوان/حيوانات/حقير/حقيرة/حقراء/سافل/سافلة/سفلة/نذل/انذال/قذر/قذرة/وضيع/لقيط/حثالة/فاجر/فاجرة/ساقطة
+وجه زق/زك/الزق/الزك/النعل/النعال/نعال/النعلة/الجزمة/الصرماية/القندرة/الكندرة/القنادر/الحلوف/لحلوف
+# Cursing parents, honour or religion
+يلعن/ينعل/ينعن/ينعال/يلعنو/نلعن/دنعل/بلعن/تلعن/تنعل/العن/انعل/انعن/يعن/ينعلبو/نعل/نعن/لعن/ملعون/ملعونة/منعول/منعولة/نعلة/نعلت ابوك/ابوكم/ابوكي/ابوكو/ابوكن/ابوج/ابوجم/ابوس/ابوش/بوك/بوكم/بوها/بوه/باباك/باباكم/امك/امكم/امكو/امج/امش/مك/مكم/موك/يماك/يماكم/والديك/والديكم/والديج/والدينك/دينك/دينكم/دينج/دينو/دينه/ديشك/ديشكم/ديش/ديك/ديكم/ربك/ربكم/ربج/ربه/ربها/شرفك/شرفكم/عرضك/عرضكم/عرضج/اختك/اختكم/اهلك/اهلكم/اصلك/اصلكم/جدك/جدكم/جدودك/جدودكم/صليبك/سماك/موتاك/موتاكم/ميتينك/خاشك/خاشكم/سلفاك/سلسفيلك/سنسفيلك/سنسفيل/طايفتك/مذهبك
+يلعن/ينعل/ينعن/العن/انعل/نعل/نعن/ملعون/ملعونة/منعول ابو~/ام~/دين~/ديش~/والدين~/والدي~/جد~/اخت~/شرف~/عرض~/اصل~/ميتين~/رب/روح~/شكل~/اللي/الوالدين/الدين/الجد/الاصل/صليب~/بو/بوهم/موتى/موتا
+يحرق/يحرئ/حرق/انحرق دين~/رب~/ابو~/ام~/عرض~/شرف~/اخت~/ميتين~/حريش~/والدين~/جد/جدك/صفاح/بوك/يماك/ديبك/ديبو/سماك/اللي
+خرب/يخرب/نخرب ابو~/دين~/رب~/عرض~/شرف~/مذهب~/طايفة~/امك/دينج/ربج/عرضج/شرفج/روحك/روحكم/روحج/ابليسك/لشتك
+يخرب/خرب/يخربيت بيت ام~/ابو~/اهل~/دين~/اللي
+يخربيت امك/ابوك/اهلك/اللي
+لعن/ينعل/يلعن/نعل/يحرق/ياخذ الله ابوك/ابوكم/ابوج/امك/امكم/امج/والديك/والديكم/والديج/اللي
+دين ام/امك/امكم/امكو/امها/امه/امهم/ابوك/ابوكم/ابوكو/ابوكوا/ابوكي/ابوها/مك/مكم/موك/يماك/يماكم/بوك/باباك/باباكم/اختك/الزح
+رب امك/مك/موك/يماك/ابوك/بوك
+ديك امك/امكم/امكو/امه/امها/ابوك/ابوكم/اهلك
+ميتين/ميتينك/ماتين امك/امكم/امكو/امه/امها/ام/ابوك/ابوكم/ابوكو/ابوه/اهلك/اهلكم/اهله/اللي/الكلب
+طلع/يطلع/هطلع/حطلع/تطلع/مطلع/طالع دين/ميتين/ديك/عين ام~/ابو~/اهل~/اللي
+سب/يسب/نسب الدين/دين/رب/ربك/دينك ام~/مك/موك
+# Doing something to somebody's mother, honour, ...
+كس/نيك/نيكي/نيكو ام~/اخت~/مك/موك/يماك/ختك/اختكم/عرض~/دين~/رب~/ابو~/والديك
+زبور/عس/زوك/سوة/تينة/كث/كص/كوس/كسس/نك/نيق/تبون ام~/اخت~/مك/موك/يماك/ختك/اختكم/عرض~/والديك
+نكت/كيس امك/امكم/اختك/ختك/مك/موك/عرضك/مرتك
+نحوي/حوا/حوي/حاوي/باغي/نطحن/نضرب/نعبد/نقود ليك/ليه/ليها/مك/موك/مو/مها/ختك/يماك
+نبول/ابول/نخرا/نخرى/نشخ/اشخ/نكحل عليك/عليكم/عليج/عليه/عليها/عليهم/فوجهك
+نايك/ناكح/نايكين/ناكحين/نحوي/حاوي/نقود/ناج/نايج ام~/اخت~/مك/موك/يماك/مرتك/مراتك/مرتو/خواتك/ختك/عرض~/رب~/دين~/ست~/اهلك/حريمك/والديك
+عير/عيري/عيرين/اير/ايرين/زبر/زبري/زبور/بيضاتي/قضيبي بيك/فيك/بيكم/فيكم/بيج/بيه/بيها/بيهم/بامك/بمك/باختك/بختك/بخواتك/بعرضك/بشرفك/بربك/بدينك/بابوك/براسك/بحلقك/بوجهك/بقلبك/ابكسك/بكسها/عليك/عليكم/وعليك/بطيزك/بصرمك
+مص/مصي/مصو/الحس/الحسي/لحس/كل/كلي/كول/كولي/اكل/اكلي/ياكل/تاكل/بوس/بوسي/لحاس/مصاص عيري/عير/ايري/اير/ايرو/ايره/زبري/زبر/ذبي/ظبي/ضبي/بتاعي/بيضاتي/بيضي/القضيب/قضيبي/قلاوي/نمي/صرمي/مكوتي/جحري/سوتي
+كل/كلي/كلو/كول/كولي/كولو/اكل/اكلي/ياكل/تاكل/ياكلو/توكل/ناكل زق/زقك/زقين/زك/زقنبوت/خره/خرة/خري/ازق/بعر/خازوق
+خره/خرة/خري/زق/زك بيك/بيكم/بيج/بيه/بيهم/فيك/فيكم/عليك/عليكم/عليج/عليه/بشرفك/بعرضك/بدينك/بربك/بوجهك/براسك/بروحك
+قطع/قص/نقطع/بقص عيرك/ايرك/زبرك/بيضاتك
+سير/سيري/سيرو/امشي/امشو/نوض/نوضي تقود/تقودي/تقودو/قود/قودي/قودو/تحوى/تحوي/ترنك
+سوق/سوقي مك/موك
+عطاي/نقش/زامل/طحان بن/ولد/امك/مك/الدوار/الحومة
+عبد/عبيد/عبدة/عبدات وسخ/وصخ/وسخة/وصخة/مخصي/مخصيين/قذر/قذرة/نجس/معفن/معفنة/كلب/جربان/خنزير/حقير
+عباد/عبدة/عبيد الفرج/الفروج/الفيران
+سن/سون/صن/سان/صون اوف بيتش/ابيتش
+سن/سون/صن/سان/صون اوف ا بيتش
+وات/وت/واد/وتس ذا/زا/دا/ذه/ذي فك
+فك/فاك/فوك/فاكنغ يو/اوف/يور/ات
+ماذر/مذر/مازر/مادر/مذير فاكر/فكر/فاكرز
+ماي/بيغ/بيق/بيج ديك
+بلو/بلوو جوب/جاب
+اكس/ايكس فيديوز/نيكس/هامستر/هامستار
+# Only in strict mode: curses and insults that people also use half in jest, and adult subjects
+? قليل/قليلة/قليلين/قليلي/عديم/عديمة/عديمين/عديمي/ناقص/ناقصة/بلا/بدون/ماعنده/معندوش/ماعندك ادب/الادب/تربية/التربية/الترابي/تربايه/الرباية/شرف/الشرف/حيا/الحيا/حياء/الحياء/اصل/الاصل/ناموس/الناموس/الخاتمة/المروءة/الرجولة
+? تربية/ترباية شوارع/وسخة/رقاصة/كباريهات/زبالة/خدامات/خدامة/شارع/حواري/كلاب/ساقطة/رخيصة/مواخير/بارات/زرايب/زريبة
+? الله/ربنا/ربي/يارب/الجن ياخذ~/ياخد~/يخد~/ياخذج/ياخذكن/يلعن~/يلعنج/ينعل~/يحرق~/يقطع~/يقلع~/يغربل~/يخزي~/يخس~/يهلك~/يهدك/يهدكم/يشل~/يعمي~/يكسر~/يموت~/يقصف~/يسخط~/يمسخ~/امسخ~/يحشر~/يفضح~/يبلي~/يصيب~/ينتقم/يخسف/يسود/يصخم/يجعلك
+? الله لا يوفق~/يوفقج/يوفقكن/يعافي~/يعطي~/يربح~/يبارك/يرد~/يرحم~/يسامح~/تربح~/كسب~/بارك/وفق~/ينطي~/ينطيج/يخلي~/يسلم~/يهني~/يعيد~/يكثر
+? الله لايوفق~/لايرحم~/لايبارك/لايعطي~/لايربح~/لايسامح~/لاينطي~/لايرد~
+? الله يعطي~ الذل/الدل/السم/الموت/عصبة/العصبة/كتلة
+? يضرب/بضرب/بيضرب/اضرب/تضرب/هضرب/حضرب/ضارب/نضرب/تضربي عشرة/عشره/عشرات
+? بائعة/بائعات/بايعة/بايعات/بياعة/بياعات الهوى/هوى
+? فتاة ليل/الليل
+? تف على وجهك/وشك/خلقتك/اصلك
+? سم/بسم/بالسم/السم هاري/الهاري/يسمك
+? لعنة/لعنت/نعلة الله عليك/عليكم/عليكي/عليج/عليكو
+? لعنة/نعلة على ابو~/ام~/روح~/اصل~/والديك/والديكم/والديه/شرفك
+? لعنة/لعنت/نعلة الله على ابو~/ام~/روح~/اصل~/والديك/والديكم/والديه/شرفك
+? لعنك/لعنكم/قاتلك/قاتلكم/قبحك/قبحكم/اخزاك/اخزاكم/اخزاه/اخزاهم/اهلكك/احرقك/اخذك الله
+? سود/سخم/صخم/يسود/قبح الله وجهك/وجهكم/وجوهكم/وجهه/وجوههم/سعيك/سعيكم
+? تبا/سحقا لك/لكم/له/لها/لهم
+? اذهب/اذهبي/اذهبوا/تذهب/تذهبي/فليذهب/يذهب/ليذهبوا/روح/روحي الى الجحيم/جهنم
+? اذهب/اذهبي/روح/روحي للجحيم/لجهنم/جهنم
+? يقطع/يقصف/يهد/يكسر/تنكسر/ينكسر/شلت/قطع عمر~/عمرو/رقبتك/راسك/ايدك/يدك/لسانك/نسل~/حيلك/شرك
+? لا بارك/رحمك/رحمكم/وفقك/وفقكم/سامحك/ردك الله
+? خرب/يخرب/خربت/انخرب بيتك/بيتكم/بيتج/بيته/بيتها/بيتو/بيوتكم/بيتكن/عقلك
+? طاح/طيح/يطيح/طايح/طايحة/طايحين/مطيح/مطيحة/اطيح/طاحت/طيحت حظ~/حض~/صبغ~/حظج/حضج/حظنه/حضنه/حظو/حضو/حظجن/حضجن/الحظ/الحض
+? طيح/يطيح الله حظ~/حض~/حظج/حضج/صبغ~
+? كبر/يكبر لف~/لفج/يلفك/يلفكم/اللفك/يطمك/طمه/طمك/طمكم/طمج/لمك/لمكم/الفك/الفج
+? يلعن/ينعل/ينعن/العن/لعنة ابو/وجهك/وشك/شكلك/خشمك/خشتك/خلقتك/اشكالكم/اشكالك/سلسفيل~/يومك/الساعة
+? جعلك/عساك/جعلكم/عساكم/انشالله الموت/للموت/السم/للسم/البلا/للبلا/المرض/العمى/الماحي/تموت/تموتوا/تنشل/تنقلع
+? جتك/جاتك/جاك/ياتك/تجيك/جتكم/جاكم القرف/خيبة/داهية/نيلة/ستين/ضربة/مصيبة/البلا/السم/العمى/الموت/الهم/الجلطة
+? داهية تاخدك/تاخذك/تاخدكم/تسمك/تشيلك/توخذك
+? يعطيك/يعطك/ينطيك/يعطيكم السم/الموت/عصب/عصبة/العصبة/كتلة/نم/دودة/الدود/الوبا/كلبة/كلب/زنزلة/بوشلال
+? ان شاء الله تموت/تموتي/تموتو/تموتون/تموتين
+? يارب تموت/تموتي/تموتين/تموتو/تولع
+? سم/العمى/وجع/عمى/ضربة/مرض في قلبك/عينك/بطنك
+? سم/العمى/وجع/عمى/ضربة/مرض بقلبك/بعيونك/بعينك/بقلبج/بروحك/بوجهك/يوجعك/يقطعك/يضربك/بيك/بخشمك
+? تفو/تفوه/تفه/اتفو/اتفوه/طز/طظ/طزز/مالت عليك/عليكم/عليج/عليكي/عليه/عليها/عليهم/على/بوجهك/فيك/فيكم/فيكي/فيه/فيها/فيهم/في/بيك/بيكم/بك
+? تف/اتف عليك/عليكم/عليج/عليكي/عليه/عليها/عليهم/بوجهك/بوشك
+? روح/روحي/روحو/غور/غوري/انقلع/انقلعي في/من داهية/ستين/وشي/وجهي
+? روح/روحي/روحو انقبر/انقبري/انتحر/انتحري/موت/موتي/انطم/انضب/انجب/انقلع/اندفن/تقود/تقودي/تقودو/قود/قودي/تعطي/تعطيو/تحوي/تكمد/تكمش
+? سد/سدي/سكر/سكري/انطم/صك حلكك/حلقك/حلجك/تمك/ثمك/فمك/بقك/بوزك/خشمك/نيعك/بلاعتك/زمارة
+? روح امك/امكم/امكو
+? كل/كلي/كلو/اكل/كول/كولي/كولو/ياكل/تاكل تبن/هوا/هوى/تراب/نعال/نعل/قندرة/قنادر/جزمة/صرماية/زفت/سم
+? الحس/بوس/تلحس/الحسي/بوسي جزمتي/نعالي/صرمايتي/قندرتي/كندرتي/رجلي/صباطي
+? على جزمتي/نعالي/صرمايتي/قندرتي/كندرتي/قفاك/قفا
+? وجه الكلب/كلب/الحمار/القرد/قرد/التيس/العنز/البومة/البقرة/الخنزير/الجحش/السعدان/النحس/العبد/العير/الشر/الفقر/البقر/القملة/الجلب/الهم/الكر/العبدة/النحسة/عبد
+? راس الحمار/حمار/البغل/لبغل/الجزمة/جزمة/الكلب/كلب/التيس/القلوة/لقلاوي
+? ابو نعال/نعلة/كرش/شخة/قرون/ضرطة/زربة/بول/كلب/جلب
+? ام شخة/زربة/ضرطة/قرون/كلب/الركب
+? عبد/عبيد/عبدة/عبدات اسود/سود/السود/سودا/سوداء/زنجي/زنوج/اقدام
+? عباد/عبدة/عبيد البقر/الصليب/الصلبان/القبور/القبر/النار/الاضرحة/الشيطان/ابليس/الجنس/البيادة/العسكر
+? بول البعير/البعارين/الابل
+? شارب/شاربين/شاربي بول/ابوال
+? احفاد/ابناء/اخوان/اولاد/عيال/نسل/اخوة القردة/قردة/الخنازير/ابليس/النكاح
+? ابناء/اولاد/عيال/احفاد الشيطان/الشياطين
+? جهاد النكاح
+? افلام/فيلم/فلم/فيديو/فيديوهات/مقاطع/مقطع/صور/صورة/مواقع/موقع/قصص/قصة/رواية/روايات/نكت/نكتة/كليب/مشاهد/محتوى/ارقام/العاب/رقص/دردشة/شات جنس/جنسي/جنسية/الجنس/اباحي/اباحية/اباحيه/ساخن/ساخنة/للكبار/سكسي/عارية/عاريات/وصخة/وسخة/بورن/خليعة/ملط/عري/شذوذ/محارم/اكس/زرقا/زرقاء
+? علاقة/علاقات/وضعية/وضعيات/اوضاع/ادوات/اهات/اثارة/رغبة/شهوة/خدمات/خدمة/تلميحات جنسية
+? العلاقة/العلاقات/الاثارة/الرغبة/الشهوة الجنسية
+? جاب/جبت/نزل/نزلت/ييجي/يجيب/جيب/اجيب/بجيب/تجيب/اجا/اجى ضهر~/ضهرو/ضهرا/ظهري/لبنك/لبني/لبنه/شهوتها/شهوته
+? القذف/قذف في/على الفم/الوجه/وجهها
+? تبادل/مبادل زوجات/الزوجات/ازواج/الازواج/زوجتي
+? سالب/موجب/مبادل/فحل سالب/موجب/مبادل/ومبادل/للموجب/للسالب/سعودي/مصري/خليجي/جدة/الرياض/القاهرة/للمتزوجات/للنساء/عنيف/بنات
+? كول/كل قيرل/قيرلز/جيرل/جيرلز
+? فوت فيتش/فتيش/جوب
+? اونلي فانز/فانس/فان
+? ليدي بوي/بويز
+? اكس/ايكس اكس/ايكس/فيديوهات
+? جنس فموي/شرجي/جماعي/خلفي/ساخن/محارم/ثلاثي/ثالث/مجاني
+? ممارسة/مارس/يمارس/تمارس/يمارسون/نمارس/امارس الجنس/جنس/العادة/الرذيلة/الحب/الشذوذ/اللواط/السحاق/الدعارة
+? العادة السرية
+? زنا المحارم/محارم
+? فتيات/بنات/نساء/نسوان/صبايا/بنت/مرة عاريات/عارية/عريانات/عريانة/ملط/متعة/الهوى/هوى/دعارة/ملاهي/الملاهي/رخيصات/رخيصة/شمال/ساخنات/الليل/ليل
+? ما/ماعندك/ماعندكم عندك/عندكم/له/لك شرف/تربية/اصل/ادب
+? حثالة/زبالة/قمامة/نفايات/اوسخ/انجس المجتمع/البشر/البشرية/الامم/الشعوب/الناس/ناس/شعب
+? تحت جزمتي/صرمايتي/نعالي/قندرتي/صباطي/رجولي
+? اقتل/اقتلي/اقتلو نفسك/حالك
+? مش/مو/موش/مب متربي/متربية/مترباي/مترباية/متربين/راجل/رجال
+? نص/نصف/شبه/اشباه/انصاف راجل/رجل/رجال/الرجال/زلمة
+? متخلف/متخلفة/متخلفين/متاخر/متاخرة عقليا/ذهنيا
+? لاعق/لاعقي/لاعقين/لاحس احذية/الاحذية/الجزم/الجزمة/البوط/البساطير
+? مخلفات/بقايا الحج/الحجاج/حجاج/الحجيج
+? عضمة/عظمة زرقا/زرقاء/زرقة
+? طرش البحر/بحر
+? مقصوف/مقصوفة/مقاصيف الرقبة/العمر
+? قلة/سوء ادب/الادب/التربية/تربية/حياء/الحياء
+? قليلة/قليل/عديم/عديمة ذوق/الذوق/الاخلاق/اخلاق/الضمير/الاحساس/العرض
+? بيت/بيوت/شبكة/شبكات/وكر/سوق دعارة/الدعارة/البغاء
+
+# Phrases in Latin letters
+# In Latin letters. Here the article is a word of its own, or part of the word.
+ibn/ebn/eben/iben/abn/bnt/bent/bint/bnet/benet/banat/wld/weld/wled/wlad/weled/welad/wleed/waled/walad/awlad/awled/ould/oulad/ouled/3yal/3eyal/akho/akhou/akhu/a5o/a5ou/a5u/e5t/ekht/okht el/il/al/l/le kalb/kelb/klb/klab/kleb/kilab/kalba/kelba/7aram/7ram/haram/hram/7rem/zina/zna/zane/zanya/zania/wes5a/weskha/wis5a/wiskha/waskha/wasa/mara/mra/gazma/jazma/sorma/surma/labwa/labwe/lebwa/7mar/hmar/khanzir/5anzir/khanzeer/5anzeer/jel7ouf/jaleb/chalb/chelb/kalib/9ahba/7alouf/hallouf/mot3a/mut3a/kawliya
+ibn/ebn/eben/bnt/bent/bint/wld/weld/wled/wlad/weled/welad/awlad/kalb mara/7mar/l7mar/hmar/lhmar/himar/7omar/khanzir/khanzira/5anzir/5anzira/kundara/kondara/jazme/jazma/gazma/sorma/sormaye/zane/zanya/ezina/ezzna/7alouf/halouf/haram/kleb
+ibn/ebn/eben/wld/weld/welad/wlad/bnt/bent sitin/setin/sittin kalb
+ibn/ebn/eben/iben/bnt/bent/bint/wld/weld/wled/wlad/weled/welad/awlad/awled/ould/oulad/ouled/3yal/a5o/akho/akhou elkalb/ilkalb/lkalb/elkelb/ilkelb/lkelb/elklab/lklab/el7aram/l7aram/l7ram/lahram/la7ram/lahrem/elharam/lharam/lhram/elzina/lzina/ezzina/zina/zna/kalb/kelb/klb/klab/kilab/wes5a/weskha/wiskha/wis5a/7ram/hram/7aram/elmara/lmara/ellabwa/elwes5a/elweskha/elgazma/jaleb/chalb
+bin/ben el/il/al/l kalb/kelb/klab/7ram/7aram/haram/hram/zina/wes5a/weskha/jaleb/chalb
+bin/ben elkalb/ilkalb/lkalb/lkelb/elkelb/l7ram/lahram/la7ram
+yabn/yabnel/yabnl/yebnel/ibnel/ebnel/bintel/bentel/wldel/weldel kalb/kelb/klb/7aram/7ram/haram/hram/zina/wes5a/weskha/mara/gazma/labwa
+ya kalb/kelb/klb/kalba/kelba/klab/kleb/kilab/kelab/himar/7imar/homar/7ayawen/jahesh/ja7esh/kondara/haqir/safla/kalbeh/kalbe/chalb/jaleb/7mar/hmar/7omar/7mir/7mara/7ayawan/7aywan/7ywan/hayawan/haywan/5anzir/khanzir/khanzeer/7alouf/hallouf/hellouf/halouf/ja7sh/ja7ech/jahsh/taneg/bhim/bhima/baheem/behim/wes5/wesekh/wisi5/wesi5/wes5a/weskha/wiskha/wsa5a/ouskha/wate/waty/wati/wateya/7a2ir/7a9ir/ha9ir/ha2ir/7aqir/nazl/nathl/safel/safela/safil/mal3oun/mal3on/zbala/zebala/zbele/gazma/jazma/sormaye/sormeye/kundara/gandara/na3al/m3afen/m3affan/ta7an/tahhan/ta77an/tahan/zamel/zemel/za9/zag/3attay/attay/9awad/9awed/9awwad/kawad/kawed/gawad/gawwad/2awad/sarsari
+yel3an/yil3an/yal3an/yl3an/yl3n/yela3n/yel3n/yen3al/yin3al/yn3al/yn3l/yena3l/yna3l/yen3an/yn3an/yna3an/ynaal/yn3alah/il3an/el3an/in3al/en3al/an3al/n3al/n3l/na3al/na3el/na3l/na3n/na3en/n3n/n3an/nal3an/la3an/la3n/ya3n/ya3en/na3dine/yn3en/yena3en/yl3en/yel3en/yelan/yen3el/in3el/il3en/ila3n/mal3oun/men3oul abouk/abuk/abok/aboukom/abukom/abokom/abo/abu/abou/bou/bo/bouk/bok/buk/boukom/babak/omak/omek/omik/omk/omok/ommak/ommek/emmak/emak/imak/immak/ummak/umak/oumek/oummek/mok/mouk/yemak/ymak/yemmak/yamak/dinak/dinek/dinik/dink/deenak/deenek/denak/din/deen/den/dinkom/dinkoun/rabak/rabek/rabik/rabbak/rabbek/rab/rabb/rabkom/ardak/3ardak/3ardek/3erdak/sharafak/sharafek/charafak/charafek/waldik/waldek/waldin/waldeen/waldeek/walidak/walidek/walidayk/sama/samak/sallafak/ekht/ekhto/ekhta/ekhtak/ekhtek/e5tak/o5tak/okhtak/ikhtak/i5tak/oukhtek/ahlak/ahlek/jdoudek/jedak/jeddak/disk/dishak/7arimak/lwaldin/weldin/weldik/salibak/rabo/rabkon/dine/dinak/denek/rou7ak/rouhak/mayten/zok/zabour/sorm/tabon/taboun/tboun
+din/deen/den/dine/dyn mok/mouk/mmok/mak/yemak/yemmak/ymak/yamak/omak/ommak/ommek/omek/omk/omok/emak/emmak/umak/ummak/oumek/oummek/babak/bouk/bok/rabak/rabek/rabbak/rab/kalb/kelb/klb/lkalb/lkelb/zebi/zeb/zah/za7/ezza7/elza7
+rab/rabb/reb mok/mouk/yemak/yemmak/omak/omek/bouk/bok/abouk
+dinmok/dinmouk/denmok/dinomak/dinyemak/dinemak/dinemmak/dinkelb/dinkalb/dinrab/rabmok
+mayten/mayteen/maytin/miten/mitin/miteen/mateen omak/omek/ommak/omk/ommek/abouk/abok/ahlak/omo/omha/elli
+yekhreb/ye5reb/y5rb/yikhreb/yi5reb/ykhreb/5orob/kharab/5arab/5rb beit/bet/bit/bayt/beet omak/omek/omk/emak/abouk/abok/ahlak/elli
+binik/bnik/bneek/aneek/anik/hanik/hanek/nakt/nikt/anech/anich/anej/naik/nikou/niko/nik/nek/neek/tnik/kis/kes/kus/ks/kous/cos/zok/zabour/zabor/sorm/tabon/taboun/tboun/tbon/tebon/teboun/tobon/tabone/taboune/hatchoun/hachoun/7wi/hwi/na7wi omak/omik/omek/omk/omok/omkom/omkon/omkoun/omkoum/omouk/ommak/ommek/ommok/emak/emik/emek/emkon/emkoun/emmak/emmek/imak/imik/immak/umak/umk/umich/ummak/oumek/oumak/oumok/oumk/oummek/2omak/2omk/2emak/yemak/yemmak/ymak/yamak/mok/mouk/mkom/mkoum/ekhtak/ekhtek/ekhtik/ekhtkon/ikhtak/okhtak/okhtik/okhtich/oktak/o5tak/o5tek/u5tak/ukhtak/oukhtek/e5tak/khtek/khtak/5tek/5tak/om/omo/omou/omon/omha/omhom/emo/emon/imo/ekht/ekhet/ekhto/ekhta/ekhton/ikht/o5t/e5t/e5to/e5ta/e5ton
+kiss/kess/zak/zouk/sout/sowt/souet/sowet/sewt/terma/termet/trmt/9a7bet/9a7bat/a7bet/kous omak/omik/omek/omk/omok/omkom/omkon/omkoun/omkoum/omouk/ommak/ommek/ommok/emak/emik/emek/emkon/emkoun/emmak/emmek/imak/imik/immak/umak/umk/umich/ummak/oumek/oumak/oumok/oumk/oummek/2omak/2omk/2emak/yemak/yemmak/ymak/yamak/mok/mouk/mkom/mkoum/ekhtak/ekhtek/ekhtik/ekhtkon/ikhtak/okhtak/okhtik/okhtich/oktak/o5tak/o5tek/u5tak/ukhtak/oukhtek/e5tak/khtek/khtak/5tek/5tak
+tabon/taboun/tboun/hatchoun/zok/sout d/dyal/ta3/te3 mok/mouk/yemak/yemmak
+zamel/zemel/zaml/ta7an/tahan bok/bouk/babak
+bok/bouk zamel/ta7an/tahan
+ayre/ayri/airi/3asba/asba bhal/bhek/brabak/brabkon/lik/lek/likom/lih/fike/fiyon/fiyoun/feyon
+nayek/nayk/nayik/nayekh/na2ek/neyek/nyek/n7wi/nahwi/ne7wi/nkawed omak/omek/omk/omok/ommak/ommek/emak/emmak/imak/ummak/umak/oumek/mok/mouk/yemak/yemmak/ymak/omo/omha/omhom/ekhtak/ekhtek/e5tak/okhtak/ikhtak/o5tak/khtek/khtak/5tek/5tak/rabak/rabek/rabkom/dinak/dinek/3ardak/martak/mratak
+nik/nike/nek/nikou/niko/niki/neek mok/mouk/yemak/yemmak/yamak/ymak/omak/omek/omk/ommak/ommek/oumek/emak/ommok/omok/khtek/khtak/ekhtak/e5tak/okhtak/3amak/rabak/rabek/waldik/din/rouhek/ro7ek/7alak/halek/halak
+ayre/ayri/airi/airy/ayry/eyre/eiri/eyri/ayreh/ayro/ayr/air/3eri/3ayri/zebi/zeby/zebbi/zobi/zoby/zobri/zibi/zabri fik/feek/fek/fiki/fikon/fikom/fikoun/bi/bik/beek/bel/bil/bl/b/be/biemak/bemak/bimak/b2emak/bomak/3lik/3lek/3alek/3alayk/3layk/3aleik/3laykon/lik/likom/fomak/fomek/fommek
+kol/kul/koul/kool/kel/kil/akal/takol/takel/bokol/yakol zeb/zebi/zebbi/zeby/zob/zobi/zoby/zobri/ayre/ayri/airi/airy/eyre/5ara/khara/5ra/khra/kharaa/za2/zag/za9/zagg/zok/zak
+mos/mus/moss/muss/mas/mass/mosi/mousi/bous/bos/bouse/el7as/ilhas/elhas/telhas/tel7as/til7as/te7as zeb/zebi/zebbi/zeby/zob/zobi/zoby/zobri/ayre/ayri/airi/airy/ayry/eyre/3eri/tizi/teezi/tezi/tize/tizy/kosi/kosy/betani/bta3i/beta3i/beidati/glawi/9lawi
+el7asi/l7as/l7es/il7as/tilhas/bokhsh/bo5sh/boos tizi/teezi/tezi/tezy/teze/6ezi/6ezy/terma
+khara/5ara/5ra/khra/kharaye/5araye/zeft 3lik/3alek/3alayk/3layk/3aleik/3laykon/3aleikom/3alekom/fik/feek/fek/fikon/fikom/bik/beek
+sir/siri/siro/sirou/seer/siir/emchi/mchi/nod/noud t9awed/tkawed/t9wd/t9wed/ta9wed/te9awed/tqawed/9awed/9wed/kawed/tkawd/t9awdi/tkawdi/t7wa/tahwa
+rou7/ro7/roh/rouh/ruh/ru7/emchi/imchi/mchi/barra nayek/nayk/naik/nayik/nek/neek/nik/zabour/ntak/entak
+rou7/ro7/roh/rouh/ruh/ru7 t9awed/tkawed/t9wd/t9wed/tqawed/9awed/tnayek/tnayak/etnak/etnayek/itnak/tnak/nik
+sed/sid/sadd/saker/sakker/seker/bala3/bla3 tizak/tizek/tezak/9ellawek
+fils/filles/fille/enfant/enfants/bande de pute/putes/chien/chienne/chiens/batard/batards/salope/putain/pd
+nique/niquer/niques/nic/nick ta/ton/tes/sa/vos/votre mere/mère/pere/père/race/daronne/soeur/sœur/morts/grand
+ta/sa mere/mère la/le pute/chienne/salope
+sale/sales arabe/bougnoule/negre/nègre/noir/juif/pute/putain/chienne/salope/batard/bâtard/pd/porc/conne/connard/merde
+gros/grosse pute/putain/salope/batard/bâtard/pd/porc/con/conne/connard/merde/bite/cul
+suce/sucer/suces/sucez ma/mon/mes/moi bite/zeb/zebi/zob/queue/couilles/chibre
+va/vas/aller/allez te/se/vous faire foutre/enculer/niquer/mettre
+va/vas/aller/allez te/se/vous foutre/niquer/branler/enculer
+casse/cassez toi/tes couilles/burnes
+trou du/de cul/balle
+dans/leche/lèche/suce ton/mon/le/moi/ta cul/fion/bite/zob
+leche/lèche moi le/la cul/bite/chatte
+va chier/chie
+fais/faire chier
+pauvre con/conne/pd/pede/pédé/merde/truie
+espece/espèce/bande de con/conne/cons/pd/pede/pédé/merde/pute/salope
+je te/vous baise/nique/encule
+fils de put/pte/ptn/putain
+balek/bats les couilles
+? ferme/fermes/fermez ta/votre gueule/geule/bouche
+? ta/sale/grosse gueule/geule/race
+? sed/sid/sadd/saker/sakker/seker/bala3/bla3/sd bouzak/bozak/bo2ak/boz/ni3ak/ne3ak/fomak/fomek/fomk/fommek/fommok/famek/temak/timak/7al9ek/7al2ak/7algak/7alqak
+? ma/ma3andak/ma3ando/ma3andkom/mafish/bidoun/bidon/balash 3andak/3ando/sharaf/charaf sharaf/charaf
+? ma3andak/ma3ando/ma3andkom/mafish/bidoun/bidon/balash sharaf/charaf
+? toz/tuz/tozz/tfou/tfo/tfoo/tfeh/tfih/tffo/tfu/tfouh/tfoh/6oz fik/feek/fek/fikom/fikon/bik/3lik/3alek/3alayk/3layk/3aleik/3laykon/3aleikom/3likom/3lek/3leik/3leykon/3ala/3la/feki
+? ye5reb/yekhreb/y5rb/yikhreb/yi5reb/ykhreb/5orob/kharab/yikhrib betak/baytak/beitak/baytek/beitek/bitak/beetak/baytkon/betkom/bet/beit
+? allah/rabena/rabi/rabbi y5dak/ya5dak/yakhdak/yakhod/yakhthek/ya5thek/ye5zik/yekhzik/yla3nak/yel3anak/yel3anek/yn3alak/ye7re2ak/ye7r2ak/yakhzik/yekhrebaytak/la
+? 3adim/3adem/3adeem/adim/2alil/alil/9lil/qalil/bla/bala/bidoun el/l/al/sharaf/charaf/adab/tarbiya/trabi/tarbeye/horma/7aya/haya/akhla9/asl sharaf/charaf/adab/tarbiya/trabi/tarbeye/7aya/haya/akhla9/asl
+? sex/seks/siks/sexe 3arabi/arabi/arab/3arbi/masri/maroc/algerie/tunisie/banat
+? 3adim/3adem/3adeem/2alil/alil/9lil/qalil/bla/bala sharaf/charaf/adab/tarbiya/trabi/tarbeye/horma/7aya/haya/akhla9/asl
+? aflam/aflem/film/films/video/videos/vidio/sowar/sewar/mawa9e3/site/sites/photo/photos/clip/clips sex/siks/seks/sexe/six/x/porn/porno/xxx/nude/nudes
+
+# Words with a letter the font does not have
+ڨحبة/ڨحبه/ڨحبات/ڨحاب/ڨحبتك/ڨواد~/ڨوادة/ڨوادين
+
+# Strict mode: mild insults, and words that also have an ordinary meaning
+? ابهيم/اتفشخ~/اتفو/اتقود/اثداء/اثول/اجحش/اجدب~/اجلخ/اجلق/احتين/احزق/احقر/احمرك/احويني/احيه/اخبل/اخدام/اخرس
+? اخرسي/اخرق/اخوث~/اخول/ادوع/اذناب/ارتزع/ارضعلي/ازامل/ازرب/ازعر/اسبي/استمني/اسحاقيات/اضرط~/اطربش/اطرم/اطقع
+? اظرط~/اعراص/افروخ/افسي/افشخ~/اقذر/اكساس/الاير/الحسيها/الحوا/الحواي/الخره/الخري/الخريات/الخرية/الزح/الزق/السوة
+? الشخة/العطاية/الفاجره/الفساء/القاي/القيز/الكرفة/الكلخ/اللعنة/اللفوه/امبايات/امبايه/امرجلي/امصه/امنيك/اناج
+? انباوي/انتاكت/انجبو/انجبي/انخمد~/اندال/اندفس/انزرب/انضب~/انطز/انطم~/انعل~/انقبر~/انقلع~/انكتم~/انكح~/اهبل
+? اهطل/اهوج/اوسخ/ايتشي/ايديوت/ايرج/ايرك/ايره/ايلاج/ايور/باطارا/بايرات/بايرة/بتلحس/بجلق/بجم/بخشج/بخشك/براغله
+? برتوش/برغلي/برهوش/بز/بزاز/بزازا/بزازات/بزازن/بزازه/بزازي/بزازيز/بزك/بزها/بزوزك/بزوزها/بزول/بزوله/بشخو/بشول
+? بصاص~/بضني/بطرونه/بطقاق/بظر~/بظراء/بعص/بعصوص~/بغال/بغايا/بغل/بغله/بغوله/بقف/بلاجكه/بلاع/بلاعين/بلبول~/بلشيت
+? بلعوط/بلهاء/بليد/بناديق/بنتاك/بندوق~/بنيكو/بهايم/بهلول/بهيم~/بوبز/بوبس/بوتم/بوتوم/بودورو/بورن/بورنو/بوزبال
+? بوزباله/بوزك/بوزكن/بومتك/بومتها/بونيته/بونيطه/بويات/بيتشز/بيضاتك/بيضاتو/بيضاتي/بيضان/بيمص/بيهيج/تبن/تتمحن
+? تجلخ/تحزق/تخرين/تخسا/تخسون/تخسين/تخوار/ترامك/ترامهم/ترمه/تزرب/تزربون/تستمني/تشخ~/تعري/تفشخ~/تفو/تقفيش/تقلاز
+? تقودو/تقودوا/تقودي/تكارين/تكفت/تكفيت/تلحس/تلحسني/تلحسيه/تمبل/تمريج/تمص~/تمصيه/تمقعير/تناج/تناجين/تناحه/تنبل
+? تنتات/تنح/تنحه/توحويح/تياسه/تيزو/تيس/تينتك/تينتكم/تينتها/تينتهم/تينتي/تيوس/ثديها/ثديين/ثور/ثولات/ثولان/ثوله
+? جالخ/جاموسه/جايح/جايحين/جايف/جايفه/جايفين/جبان/جبانة/جبناء/جبورا/جبورة/جحاب/جحاش/جحوش/جدبة/جدبنه/جرابيع/جراوي
+? جربان/جربانه/جربانين/جربوع/جربوعه/جريذي~/جزمه/جعب/جعبات/جعبك/جعبها/جعبو/جفص/جلاخ~/جلاق/جلف/جلق/جلنف/جماع/جنوس
+? جواعة/جيفة/جيكر~/حازق/حتالة/حراكيش/حرامي~/حرايمية/حربايه/حزاق/حزقات/حزقة/حزيقة/حشاهولك/حشرة/حشيهولك/حفرتل
+? حفشخ~/حقارة/حقراء/حلالف/حلايلي/حلمات~/حلمتها/حلوف~/حمار~/حمارين/حمرنة/حمير/حنيك/حنيكه/حواك/حواي/حواية/حويتها
+? حيزبون/حيفشخ~/حيوانه/حيونه/خازوق/خانب/خانز~/خايب~/خاين/خبل~/خبول/خراس/خرة/خرتيت/خرزتك/خرسي/خرطي/خرع/خرقاء
+? خرقج/خرقك/خرويع/خري/خريا/خريات/خرية/خريت~/خريط/خريع/خسيس~/خصاك/خصوة/خصي/خصيان/خصية/خماج/خمام/خمج/خناث/خناثى
+? خنازير/خنثه/خنثوي/خنثى/خنجه/خنز~/خنزير~/خنوثه/خنوثيه/خنونة/خنيس/خوازيق/خوثان/خوثة/خوليه/خونة/خونجي/خيخ~/داشر~
+? داشرات/دبنك/دجه/دخرا/دزك/دشر/دشير/دعارة/دلاديل/دلخ~/دلدول/دلوخ/دمدومة/دنبك/دنبوع~/دندوك/دنيء/دنچب/دهل/دواشر
+? دواشين/ديس/دينامك/ديوت/ديوتين/ديوس~/ذبي/ذلف/رافضي~/رافظي~/رخاس/رخمات/رخمه~/رخوم/رخيس/رداحه/رذيل/رعناء/رويبضه~
+? رويجل/زابي/زامل/زامله/زاملين/زاني~/زباب/زبار/زبال~/زبايل/زبر/زبراط~/زبرك/زبركم/زبرها/زبرهم/زبرو/زبري/زبل~
+? زبوب/زبوبه/زبوبي/زبورك/زبوركم/زبوره/زبورها/زبورهم/زبوري/زبوك/زح/زراط/زرب/زربات/زربان/زربه/زربو/زربوا/زرطه/زط
+? زطوط/زطي~/زعرا/زعران/زعره/زعكه/زغب/زغبها/زفت/زفته/زفر~/زق/زقاقي~/زقتك/زقك/زقي/زك/زكتك/زكم/زكو/زلابات/زلابه
+? زلايب/زمال/زمله/زنابيل/زنادقه/زنانتك/زنانتو/زنانه/زناني/زناه/زنبور~/زنبيل/زنجي~/زنجيات/زنجيين/زنخ~/زنطور
+? زنكوله/زنوج/زنيم/زواف~/زوافره/زوافيه/زوامل/زواني/زوب/زوبر/زوبه/زوبو/زوبي/زوبيا/زوفري~/زويمل/زيج/سادي~/سافل
+? سافله/ساقط~/ساقطات/ساقطين/ساكسي/سالوب~/سايبات/سايبه/سبابيل/سبال/سبالوه/ستوبيد/ستيوبيد/سحيج~/سختجي/سختچي/سخيف~
+? سربوت~/سربوط~/سرسجي~/سرمك/سرمها/سطل/سعدانه/سعلو~/سفاله/سفله/سقاط/سقايط/سكارجي/سكساوي/سكط~/سلونقا/سمج~/سمسير
+? سنطيحه/سواقط/سوالب/سوة/سوتك/سوتها/سوتو/سوكارجي/سيس/سيكس/سيمب/سيمبات/شاذ~/شاذات/شاذين/شارفه/شالوطيه/شبق~/شخ
+? شخوا/شخيت/شراكوه/شراكيه/شرج/شرجها/شرقان~/شرمت/شرمو/شروك/شروكي~/شعبوط/شفار~/شفشاف~/شكام~/شكامين/شكب~/شلاتي
+? شلاخ/شلاكة/شلايك/شلق/شلقة/شلكات/شلكة/شماسه/شمايت/شمطا/شمطاء/شهوة/شواذ~/شواشنه/شواشين/شواكر~/شوشان/شوشانة
+? شيات~/شيطه/شيطي/شيطيه/شيكور~/شيميل/صخل~/صخول/صرامكم/صرامهم/صرامي~/صرصور/صرم/صرمك/صرمكم/صرمه/صرمها/صرمهم/صرمي
+? صروم/صعاليك/صكعة/صميلة/صنطيحة/صياعة/صيع/ضبري/ضكريات/ضكريه/طبجي/طبزة~/طحان~/طحانين/طراطير/طربش/طرطور/طرمة/طرن
+? طز/طزين/طظ/طفار/طفارة/طقاع/طقاق/طكعه/طكوع/طنبر/طنجير/طنطات/طواشي/طوبجي/ظبري/عارات/عاري~/عاهات/عاهة/عايبة/عبط
+? عبطاء/عبيط~/عرابجه/عراة/عربجه/عربش/عربوش/عرصا/عرصات/عرصه/عريان/عريانه/عريانين/عزاوة/عزي/عزية/عصبا/عصبتك/عصبتو
+? عصبتي/عطاي/عطايات/عطايتي/عفط~/عقربه/عكرتة/عكون/علوج/علوق/عنبو/عنبوك/عنبوكم/عنبوه/عنتيل/عنتيلة/عوالق/عواليق
+? عوانس/عوايني/عوبه/عولق/عولقه/عوير~/عير/عيرك/عيركم/عيره/عيرها/عيري/غباء/غبي~/غثيث~/غجريات/غشمه/غشيم~/غلفا
+? غلفاء/غلفه/غنج/غوغاء/فاجر/فاجرا/فاجرات/فاجرون/فاجرين/فاسق~/فاشخ~/فافي/فاك/فايحة/فجار/فرخ/فروخ/فساق/فساي~
+? فسوتك/فسوه/فسيت/فشخ/فشخك/فشخنا/فشخني/فشخها/فشخو/فشرت/فطايس/فطيس~/فقحت/فلتانات/فلتانة/فلقس/فلقسي/فياجرا/فياغرا
+? فيبريتر/قارحة/قاعك/قاعو/قبوريه/قبوريون/قبوريين/قحطوط/قذارة/قرج/قرجيه/قرد~/قرداشه/قرشاله/قرشانه/قرود~/قرچ~/قزم
+? قزيبة/قضيب~/قعرك/قعور/قفاص~/قلزت/قلوة/قنادر/قندره/قواد~/قود/قودك/قودكم/قودو/قودوها/قودي/قووايد/قيز/كانبو
+? كاولي/كاوليات/كاوليه/كبابل/كبول~/كتحوي/كتخور/كثم/كحبات/كحبة/كحبت~/كديش~/كراخين/كرزتلي/كرفة/كركوبه/كسكوسك
+? كسكوسها/كسمن/كسوس/كشاش/كعالتك/كعالص/كعصاوي/كعصة/كعلوز/كعلوص/كفات/كفاتة/كلاب/كلاخ/كلاوجي~/كلاويك/كلاوچي~/كلب
+? كلب~/كلبة/كلبون/كلبين/كلجه/كلجي~/كلخ/كلوت~/كلچيه/كمارة/كمامر/كنحوي/كندره/كنديانه/كواد/كوادات/كوادة/كوافا
+? كواوله/كواوي/كوايد/كوديان/كوسك/كوسها/كيخور/كيدار/كيقلز/كيلوت~/كينكي/كيولي~/لباوي/لبوات/لبوه/لحاس/لحاسين/لحس
+? لحسة/لحست/لحستني/لحيس/لخمة/لسوة/لصرمي/لطام/لطامه/لطامين/لطخ~/لعق/لعوب/لعينة/لغالغه/لفعة/لفو/لفوات/لقطاء/لقوف
+? لقيط~/لواط~/لواكه/لوتي~/لوزر/لوكيه/مؤخرات/مؤخرة/مانيوك/مايص~/مايع/مايعه/مايعين/مبزلة/مبعر~/مترجلات/مترجله
+? متوول/مجاديب/مجاذيب/مجلخ/مجلق/مجوسيه/محنوث/محوية/مخابيل/مخاصي/مخانب/مخبل~/مخبلين/مختل~/مختلين/مخصي~/مخنن
+? مراركة/مرخس/مروكي~/مزبل~/مزرب/مزغبه/مزفت/مزلط~/مساحقة/مساخيط/مسخ~/مسخره/مسطك/مسطي~/مسوخ/مشخه/مصطك/مصطي~/مصوني
+? مصوه/مصي/مصيلي/مصيه/مضاجعة/مطايا/مطبلين/مطورنه/مطورني/مطي~/معاتيه/معاق~/معاقين/معوق~/معيدي~/معيديات/مفسي
+? مفشخ~/مفشخين/مفلقه/مقاودة/مقرف~/مقمل~/مقملين/مقود~/مقودين/مكبوت/مكبوتين/مكسح~/مكسحين/مكود~/مكوه/ملاقيط/ملط
+? ملطشه/ملوط~/مماحين/ممحون/منتاچ/منغول/منغولي/منقش/منيجه/مهابيل/مهايطي~/مهبول/مهزا/موبن/موسخ~/ميتيني/ميلف
+? مينون~/ناجت/ناجك/ناجكم/ناجني/ناجها/ناجهم/ناجو/ناجوا/ناجوك/ناجوكم/ناجوها/ناجوهم/ناصبي~/ناكو/نايك/نايكا/نايكو
+? ناچو/نتن/نتنه/نجبي/نجس~/نحشالك/نحويها/نحويهم/نخرا/ندل/نذاله/نذل~/نزرب/نصيرية/نصيريين/نطع/نغال/نغل/نفشخ~/نقش
+? نقوشا/نقوشة/نكسين/نكفت/نموم/نهدها/نهديك/نهدين/نهديها/نهود~/نيجرو/نيع~/نيعو/نيغر/نيغرو/نيكات/نيكتين/نيكم/نيكن
+? نيچه/نچب~/هامل/هاملة/هايت/هايته/هايج~/هايجين/هايشة/هباب/هبيل~/هتشخ~/هتلي~/هتليين/هجالات/هجالة/هشات/هشخ~/هطف~
+? هطله/هطوف/همج~/همجيين/هوامل/هوانات/هوايش/هورني~/هومو/هيجان~/هيجتني/هيجتيني/هيجني/هيشخ~/هيلق~/هيلك/هيلكه
+? هيلكي~/واطي~/واطيين/وراعين/ورعان~/وساخه/وسخ~/وسخان~/وسخين/وصخ~/وصخات/وصخين/وصفان/وضيع/وضيعة/وغد/وقح~/وقحين
+? ياتور/ياجايح~/ياحيوان/يارمه/ياسبي/ياطور/ياعب/ياعرسه/ياعره/يالبغل~/يالتكروني~/يالجايح~/يالحركي/يالرخيس~
+? يالزامل/يالصلب/يالصلبي/يالعبد/يالعبده/يالعبيد/يالكلب~/يالمعدان/يالنقش/يالنوريه/يالهرم/يالهندي/يامنقش/يانمي
+? يبهوك/يتفشخ~/يجامع~/يحزق~/يحمار~/يخسا/يخسون/يخسي/يزرب/يزربون/يزغب/يسبونشي/يستمني~/يشخ~/يشخشخ/يشخو/يشخوا
+? يشكوبي/يطحان/يطقع~/يعبتج/يعبتك/يغبي/يفسون/يفسي~/يفشخ~/يكفت~/يكلاب/يكودن/يكودون/يلبوه/يلحس~/يلعن/يلعنج/يلوط~
+? يمتنا/يمرج/يمعر/يمنيو/يناج/ينعل~/ينقش/ينكح/چب/چلاب/چلب/چلبه
+? اباحي/اتبسز/اتخوزق/اتعولق/اتفشخت/اتفشخو/اتمحن/اتنيل/احمق/اخرسو/اخوانجي/اخونجي/ادبسز/اذلف/ارداف/ارعن/استخرس*
+? استرجال/استمناء/اضاجع/اطوبز/اغبيا/اغتصب/افشخل/انتصاب/انثبر/انجاس/انخرس/انخوزق/انذال/انذلف/انضرط/انظرط/انعنبو*
+? انفشخ/انقلعو/انمحن/انچب/انچلب/اوباش/اورجازم/اورغازم/اوغاد/اولادالحرام/اونطجي/ايروتيك/بالطقاق/بتتمحن/برابيق*
+? برابيك/برازرز/براهش/بربوق/بربوك/بزرنج/بزولت/بزيزات/بشوله/بظور/بعابص/بعابيص/بعبوص/بلبوص/بوركابي/بوزبل/بوهيوف*
+? تافه/تاوهات/تبرهيش/تبنيط/تجليخ/تجليق/تحشيهال/تحشيهول/تساحق/تستحمر/تشرشح/تضاجع/تضرط/تطوبز/تظرط/تعولق/تفخيذ*
+? تفشخو/تفلقس/تكرزت/تكلاخ/تمنيك/جحش/جدبان/جرذ/جعمص/جلجوق/جلخ/جنقاجوره/جنقاوي/حثال/حشاتهال/حشاهال/حشاوهال*
+? حشيتهال/حشيتهول/حشيتيهال/حقارت/حقير/حمق/حويتك/خامج/خايس/خبلان/خربروح/خرنكعي/خسيت/خصيت/خوانجي/خوزق/خيبوع/دايح*
+? دحابش/دحباش/دماغسز/رتارد/رعاع/روافض/روافظ/رويفض/ريتارد/ريترد/زبابيك/زبنان/زربت/زعاطيط/زعرن/زعطوط/زقنب/زكوك*
+? زنديق/زنطيط/سادومازو/سحاق/سرابيت/سرابيط/سرسر/سكيط/سلاكط/سلكوط/سلڭوط/سلݣوط/سنسفيل/سوسول/سيبندي/شخاخ/شخيخ/شذوذ*
+? شراشيح/شرشح/شرشوح/شرنقش/شكوبي/شلافطي/شلاهبي/شلايتي/شلفطي/شلهبي/شماكري/شمكار/شهواني/شهوت/شوارعي/صايع/صرماي*
+? صعلوك/صلكوط/صلڭوط/ضاجع/ضراط/ضرط/ضروط/ضريط/طقع/طقيع/طلطميس/طوبز/ظراط/ظرط/ظروط/عاريات/عانس/عربجي/عربنجي/عفطي*
+? عكاريت/عكروت/علمانجي/علمنجي/علوقيه/عولاق/عڭون/عݣون/غرنبش/غنيك/غوغائي/فاغوت/فايبريتر/فشخت/فشخل/فلاقنة/فلنقاي*
+? فمنازي/فيتيش/فيمنازي/فيمينازي/قحقوح/قذر/قرباط/قردوغان/قزيبت/قشامر/قشمر/قطرايل/قطريائيل/كاماسوترا/كحلوش/كحيان*
+? كذاب/كرخان/كسماتك/كلزفت/كلوشار/كمارتك/كوسمين/كولجيرل/كولقيرل/كوندوم/كيحزق/لبرالجي/لعنبو/لغلغي/لواطي/ليبرالجي*
+? مؤخرت/ماخور/مازوخي/مبردع/مبرهش/مبهوك/مبوهل/متحشيهال/متخلف/متخوزق/مترمة/متساحق/متصهين/متعولق/متمايص/متمايع*
+? متمحن/متنسون/متنيل/مجعمص/مجعور/مجلوق/مجيف/محاشم/محشيتل/محشيهال/مخبول/مخلوض/مخلويض/مخمج/مخنز/مخوزق/مزغوب*
+? مساحقات/مساطيل/مسترجل/مسخوط/مسربت/مسطول/مسودن/مشرشح/مصخم/مصخوط/مضاريط/مضراط/مضرط/مطبلاتي/مطفوق/مطقع/مطكع*
+? مطلوق/مطوبز/مظرط/معتوه/معفن/معفون/معولق/معوهر/مغفل/مفشوخ/مفلقت/مفلقس/مفنس/مقرقب/مكابيت/مكالخ/مكرسح/مكسكس/مكلخ*
+? مكوت/ملاعين/ملاهط/ملحوس/ملسون/ملعون/ملقوط/ملهط/منحبكجي/منحرف/منحط/مندكور/منسون/منعول/منكوح/منيول/مهبل/مهتلف*
+? مهزق/مهطوف/مواخير/مومس/ميتينك/ميتينه/ميلفات/مينيوك/ناكت/نجلخ/نحزق/نحشيهال/نحشيهول/نحويك/نسوانجي/نسوانچي*
+? نسونجي/نطوبز/نعلت/نعنبو/نودز/نونت/نويصبي/هبل/هركاو/هفلقس/هنجراني/هنيكه/هنيكو/هيشخو/ولدالحرام/ولدلحرام/يتساحقن*
+? يتعولق/يتفشخو/يتمحن/يجعمص/يجلخ/يجلق/يحشيهال/يحشيهول/يحقير/يحويك/يحيوان/يخربيت/يخنزير/يخوزق/يزباله/يزرط/يزغبك*
+? يزغبه/يسافل/يستحمر/يضاجع/يضرط/يطكع/يطوبز/يظرط/يعبته/يعبيط/يفشخو/يفلقس/يقحب/يلعنك/يمتخلف/ينزرب/ينعنبو/ينمحن*
+
+? 2ahbal/2erd/2ird/2rod/3abee6/3abeet/3abeta/3abi6/3abit/3abita/3akareet/3akarit/3akrat/3arsah/3asbah/3asbe
+? 3asbek/3asbet/3atai/3atay/3ataya/3ataye/3eer/3ele2/3elq/3erak/3eri/3ery/3esba/3l2/3osba/3rs/5amej/5amja
+? 5anazir/5anez/5anza/5asis/5eri/5nez/5omaj/5sis/6a7an/6abon/6aboun/6obje/6obji/7a2er/7a2ir/7a9ir/7aker/7akir
+? 7alof/7alouf/7amer/7amir/7aqeer/7aqir/7elouf/7emar/7emir/7ewan/7imar/7imara/7lalef/7mar/7mara/7mir/7omar
+? 7omara/7wak/7waya/7wi/8abeya/8abi/8abiya/8aby/9a7ab/9a7bah/9a7bat/9a7be/9a7bet/9alwa/9awdha/9erd/9ird/9o7ba
+? 9owad/a7bah/a7beh/a7eh/a8biya/aghbia/aghbiya/ahba/ahbal/ahbe/ahbeh/ahbl/airi/akroot/akrout/al97ba/al9a7ba
+? an3al/aneech/aneekha/aneeko/anichik/anik/anikha/asba/asbalik/athwal/ayr/ayre/ayren/ayri/ayro/ayron/b8al/ba8el
+? ba8l/baghel/baghl/bahim/bahima/barhouch/batarde/bazola/bazr/bedan/bedani/bedano/behim/behima/berhoch/berhouch
+? besho5/beydan/bezaz/bezola/bghal/bghel/bhayem/bhaym/bhem/bhema/bhim/bhima/bicot/bitnik/bizaz/bnika/bordel
+? boufta/bouzbal/bouzebal/brahch/brahech/branle/bsho5/bshokh/bt3rs/butt/by3rs/bydan/byneeko/bzez/chalb/charmot
+? chatte/chelb/chier/chlab/chmakria/cochon/cochonne/cul/d3ara/da3ara/da3era/dayus/de3ara/diyouth/el3an/el7as
+? el7asi/el7asily/el7asli/enik/etfo/etfou/ethwel/eyre/eyri/ezamel/fdp/ga7sh/gahsh/gamosa/gamousa/garce/gawad
+? gawada/gazma/gewad/ghabe/ghabeya/ghabi/ghabia/ghaby/gowad/gwad/ha2ir/ha9ir/hableh/hachon/hachoun/hakir
+? hallouf/halof/hamir/hanekk/hanik/haqeer/haqir/hayawan/hayawen/hayewen/hayga/haygan/hayja/hayjan/hayjane
+? hayjeh/haywan/hbal/hbel/hbil/hbila/hemar/himar/hiwan/hlalef/hmar/hmara/hmir/hneek/hneekak/hnik/homar/hwiha
+? hwini/il3an/il7as/il7asli/in3al/inayek/inik/intak/ja7ash/ja7ech/ja7esh/ja7sh/jahech/jahesh/jaye7/jazma
+? kaboula/kalakh/kalb/kalba/kalbe/kalbeh/kaneeth/kaoued/kawad/kawada/kboul/keboul/kelab/kelb/kelba/kelbe/keleb
+? kerfa/kes/kesik/khamej/khamja/khanazir/khanez/khanza/khanzeer/khanzir/kharay/kharaya/kharaye/khariya/kharya
+? kharyan/khasis/khekri/khemja/kheneth/khenith/khenzir/kherye/kheryeh/khikri/khinzir/khirya/khirye/khiryeh
+? khnez/khnzir/khomaj/khoneth/khorza/khowal/khsis/khwal/kilab/kisemo/kisimo/klab/klaoui/klawi/klawik/klawy/kleb
+? kondara/kosech/kosema/kosich/kosik/kosmak/kowad/ksm/ksom/kundara/kus/kusak/kusich/kusik/kwed/l3atay/l7as
+? l7asi/l7asli/l7mar/la3anet/la3net/la7as/la7asa/la7asin/la7asset/la7es/la7s/la7set/labawy/labwe/labweh/lahas
+? lahasa/lahasin/lahbil/lbhim/lhmar/lkalb/lkelb/lklab/lklawi/loti/loty/loute/louteh/louti/louty/lta7an/luti
+? m3a2/m3afna/m3aq/m3rs/m3rsa/m3rsen/m3rsin/ma3ras/mahbol/mahboul/mahbul/malhat/maniak/maniake/manyuk/manyuka
+? manyukin/mas5/maybon/mbadan/mehboul/mentak/menyuk/mhabel/mibon/mibone/mkalkha/mkelkha/mklakh/mkle5/mklekh
+? mnayech/mnik/mo3a2/mo3ak/mo3aq/mou3ak/mou3aq/mousakh/moussa5/msakhet/mse5/mslout/mu6i/mybon/n3al/n3el/n3en
+? na3al/na3el/na3en/na3lat/na3n/na7wi/na9ch/nadel/nadhl/nadl/nahwi/nakech/nayak/nayek/nayeka/nayik/nayika/nayk
+? nayki/naykin/neech/neechni/neek/neeka/neekak/neekha/neekni/neyka/neykin/nik/nikha/nikhom/nikomo/niktek/niktik
+? nique/niquer/niques/ntak/ntm/nyak/ptin/ptn/puta/qalwa/qawad/qird/qowad/safel/safil/safla/safle/salgot/sarsary
+? sefil/seks/shalaga/shalake/sharmat/sharmit/shemkar/siks/sorm/sormak/sorme/sormi/sormo/srmk/suce/surmak/t3ris
+? t7an/t7ana/t7in/t7ine/t7inek/t7inkom/t7wi/ta3ris/ta3rs/ta7an/ta7ana/ta7ane/ta7anet/ta7anin/ta7anit/tabon
+? tabone/taboun/tabouna/taboune/tafha/tahan/tahana/tahane/tahanet/tahanin/tapette/tays/tboun/tboune/te3aras
+? te7wa/te7wi/tebon/teboun/teezo/teezon/tefeh/tefhin/tefih/terma/termet/tezko/tfeh/tfih/tfo/tfoh/tfou/tfouh/tfu
+? tfuh/tizi/tizo/tobje/tobji/toubje/toz/tozfeek/tozfik/trma/trmt/wa6i/wa6y/wa6ya/was5/wase5/wasekh/wate/wati
+? watia/waty/watyeh/wes5/wes5a/wes5e/wes5een/wes5in/wis5a/wisi5/wisikh/wiskha/wsa5a/wsakha/wse5/wsi5/wsikh
+? y3aras/y3rs/y7wi/y7wih/ya3l2/yahwik/yenik/yet3aras/yl3n/yna3l/youpin/yt3rs/za36oo6/zab/zabala/zabor/zaborek
+? zabour/zaboura/zabrak/zabre/zabri/zabry/zabur/zamel/zaml/zamla/zarba/zawamel/zbala/zbale/zbaleh/zbel/zbela
+? zbeli/zbelit/zbeyel/zboba/zbouba/zeb/zebala/zebale/zebek/zebel/zebla/zeble/zemel/zib/zibak/zibala/zibale/zibi
+? zibri/zirba/zmal/zobe/zobo/zok/zokha/zoki/zokou/zokoum/zubak/zubby/zubek/zubo/zubr/zubra/zubri
+? 5anzer/5anzir/5enzir/5inzir/5nzir/7ayawan/7ayawen/7aywan/7aywen/7eywan/abruti/chemkar/clochard/connerie*
+? cretin/crevard/debile/foutre/ghabiy/m3afen/mafshou5/mafshoukh/mas5ot/mas5out/maskhot/maskhout/me3afen/me3ars*
+? mes5out/meskhout/met5alef/metkhalef/mit5alef/mkala5/mkalakh/mkele5/mkelekh/mo3afen/mo3ars/mot5alef/mota5alef*
+? mota5alf/mota5lef/motakhalef/motakhlef/motkhalef/moutakhalef/mt5alef/mtkhalef/salgout/sarsari/selgot/selgout*
+? slgot/slgout/sormeye/tafeh/tafih/tel7as/til7as/wese5/wesekh/weskh/yel3an/yel3en/yel3n/yela3en/yela3n/yen3al*
+? yen3el/yil3an/yl3an/yn3al/yn3el/zbele*
+
+# Words that only look like a prefix plus one of the words above
+! ألعوبة/البزاز/البويات/البيضان/الزامل/الزبر/الزرب/الزنانة/السائبة/الساقط/الصعاليك/الطحان/الطوبجي/العزى/المائع
+! المطايا/المقود/المكوة/المنحرف/النهود/بالمعيدي/بثور/بعير/بعيرك/بعيره/بعيري/عطائي/فخره/فخريا/فخرية/قضيب/كتبن
+! كسوتك/كشخ/كشخوا/كفافي/كفاك/كنتن/لزق/للحس/مؤخرة
