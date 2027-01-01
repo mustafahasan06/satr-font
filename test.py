@@ -60,6 +60,7 @@ def masked(text, lang="en"):
 
 HIDE = """shit SHIT sh!t $hit shiiit s.h.i.t f*ck fuckyou a$$ bitch f-u-c-k hell
 a7a A7A a7aaaa 5ara kosomak kosssomak sharmoota sharmouta s.h.a.r.m.o.o.t 9a7ba teezak 3ars
+elsharmouta elSharmoota elka7ba bteezak 3teezi bkosak bkosik kosekhtak kosardak ksmak mab3ous y5ra baneekak fkn btch fvck beotch
 كس كسك كسها كسمك كسمكم كسختك ينيكني نيكني نيكنا طيز طيزك طيزها زب زبي زبك نيك خرا شرموط شرموطة شرموطه شرموطين شراميط قحبة قحبه قحبات
 منيوك منيوكة منيك متناك متناكة عرص خول خولات احا أحا آحا لوطي عاهرة سكس سكسي
 كســـك كـــس شـرمـوطـة كسسسس كسسك طيييييز طيييزك شرمووووطة شررموووطه قحبببة خراااا احاااا مناييك
